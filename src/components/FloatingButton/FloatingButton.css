@@ -1,0 +1,51 @@
+.relative {
+  position: relative;
+  /* padding-top: 30px; */
+}
+
+.floating-button {
+  position: absolute;
+  top: -160px; /* Adjust the top value to position the button vertically */
+  right: 12px; /* Adjust the right value to position the button horizontally */
+  background-color: #696969;
+  color: #fff;
+  padding: 10px 10px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  
+}
+
+.floating-button:hover {
+  background-color: #0057b0; /* Adjust the hover color if needed */
+}
+
+.button-icon {
+  width: 36px; /* Set the width of the icon */
+  height: 36px; /* Set the height of the icon */
+  margin-right: 10px; /* Adjust the margin as needed */
+}
+
+.floating-button::before {
+  content: attr(title); /* Display the title attribute content */
+  position: absolute;
+  background-color: #000;
+  color: #fff;
+  font-size: 14px;
+  padding: 5px;
+  border-radius: 5px;
+  bottom: 100%; /* Position the tooltip above the button */
+  left: 50%;
+  transform: translate(-100%,-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  width: auto;
+  height: auto;
+}
+
+.floating-button:hover::before {
+  opacity: 1; /* Show the tooltip on hover */
+}

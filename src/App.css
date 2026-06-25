@@ -1,0 +1,18 @@
+/* Small screens */
+@media (max-width: 768px) {
+  /* CSS styles for small screens */
+}
+
+/* Medium screens */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* CSS styles for medium screens */
+}
+
+/* Large screens */
+@media (min-width: 1025px) {
+  /* CSS styles for large screens */
+}
+
+.styling {
+  background-color: #FFC4E8;
+}

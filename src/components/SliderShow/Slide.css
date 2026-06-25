@@ -1,0 +1,23 @@
+.image-container {
+    width: auto; /* Set your desired width here */
+    max-width: 100%; /* Ensure the container doesn't exceed its parent's width */
+    position: relative; /* Required for absolute positioning of the image */
+}
+
+/* Make the image responsive while maintaining its aspect ratio */
+.responsive-image {
+    width: auto; /* Ensure the image takes up the entire container width */
+    height: 400px; /* Maintain the aspect ratio */
+    display: block; /* Remove any potential inline spacing */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+}
+
+.slick-sliders{
+    overflow: hidden;
+}
+
+.slider-container{
+    width: 100%;
+}
